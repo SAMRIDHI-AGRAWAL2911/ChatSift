@@ -1,0 +1,175 @@
+=== DE-CLUTTERED CHAT HISTORY REPORT ===
+Original Total Lines: 500
+Cleaned Total Messages: 40
+============================================================
+
+[1] [Time: 10/07/2026, 09:04 to 12/07/2026, 01:01]
+    Senders: Alice, Bob, Charlie, David, Eve, Frank, Grace, Henry, Ivy, Jack
+    Message: Good morning!
+------------------------------------------------------------
+[2] [Time: 10/07/2026, 09:09 to 11/07/2026, 10:47]
+    Senders: Alice, Bob, Charlie, David, Henry, Ivy, Jack
+    Message: GM guys
+------------------------------------------------------------
+[3] [Time: 10/07/2026, 09:26 to 12/07/2026, 01:24]
+    Senders: Alice, Bob, Charlie, David, Eve, Frank, Grace, Henry, Jack
+    Message: Sounds plan.
+------------------------------------------------------------
+[4] [Time: 10/07/2026, 09:35 to 12/07/2026, 01:30]
+    Senders: Bob, Charlie, David, Eve, Frank, Grace, Henry, Ivy, Jack
+    Message: Let's catch up tomorrow.
+------------------------------------------------------------
+[5] [Time: 10/07/2026, 10:03 to 12/07/2026, 02:52]
+    Senders: Alice, Charlie, David, Eve, Frank, Grace, Henry, Ivy, Jack
+    Message: Interesting point.
+------------------------------------------------------------
+[6] [Time: 10/07/2026, 10:24 to 12/07/2026, 03:19]
+    Senders: Alice, Bob, Charlie, David, Eve, Frank, Grace, Henry, Ivy, Jack
+    Message: Checking the logs now.
+------------------------------------------------------------
+[7] [Time: 10/07/2026, 10:41 to 11/07/2026, 22:13]
+    Senders: Alice, Bob, Charlie, Eve, Frank, Grace, Henry, Ivy, Jack
+    Message: The weather is nice today.
+------------------------------------------------------------
+[8] [Time: 10/07/2026, 10:58 to 12/07/2026, 02:33]
+    Senders: Alice, Bob, Charlie, David, Frank, Grace, Henry, Ivy, Jack
+    Message: Did you check out the new update?
+------------------------------------------------------------
+[9] [Time: 10/07/2026, 11:02 to 12/07/2026, 02:10]
+    Senders: Alice, Bob, Charlie, David, Eve, Frank, Grace, Henry, Ivy, Jack
+    Message: Will update soon.
+------------------------------------------------------------
+[10] [Time: 10/07/2026, 11:07 to 12/07/2026, 02:00]
+    Senders: Alice, Bob, Charlie, David, Eve, Frank, Grace, Henry, Ivy, Jack
+    Message: Almost finished with my task.
+------------------------------------------------------------
+[11] [Time: 10/07/2026, 12:05 to 11/07/2026, 15:15]
+    Senders: Alice, Charlie, Frank, Grace, Henry, Jack
+    Message: Yes, I did
+------------------------------------------------------------
+[12] [Time: 10/07/2026, 12:14 to 11/07/2026, 14:15]
+    Senders: Alice, Bob, David, Eve, Grace, Henry, Jack
+    Message: Me too!
+------------------------------------------------------------
+[13] [Time: 10/07/2026, 12:17 to 10/07/2026, 14:54]
+    Senders: Charlie, David, Ivy
+    Message: Done
+------------------------------------------------------------
+[14] [Time: 10/07/2026, 12:41 to 11/07/2026, 12:24]
+    Senders: Bob, Eve, Henry
+    Message: Same here
+------------------------------------------------------------
+🚨 [IMPORTANT HIGHLIGHT]
+[15] [Time: 10/07/2026, 12:47]
+    Senders: Jack
+    Message: Reminder: We have our weekly sync meeting at 4 PM today.
+------------------------------------------------------------
+[16] [Time: 10/07/2026, 12:53 to 11/07/2026, 15:04]
+    Senders: Alice, Bob, Charlie, David, Eve, Ivy, Jack
+    Message: Looks good to me
+------------------------------------------------------------
+[17] [Time: 10/07/2026, 13:04 to 11/07/2026, 15:08]
+    Senders: Alice, Bob, Charlie, Eve, Grace
+    Message: Yep, all set
+------------------------------------------------------------
+[18] [Time: 10/07/2026, 13:14 to 11/07/2026, 15:34]
+    Senders: Bob, David, Eve, Grace, Ivy
+    Message: Done from my side
+------------------------------------------------------------
+[19] [Time: 10/07/2026, 14:06 to 12/07/2026, 03:01]
+    Senders: Bob, Charlie, David, Eve, Frank, Grace, Henry, Ivy, Jack
+    Message: I am working on the docs.
+------------------------------------------------------------
+[20] [Time: 10/07/2026, 14:18 to 11/07/2026, 14:50]
+    Senders: Alice, David, Eve, Grace, Henry, Jack
+    Message: I agree
+------------------------------------------------------------
+[21] [Time: 10/07/2026, 16:02 to 11/07/2026, 18:21]
+    Senders: Alice, Eve, Frank, Grace, Jack
+    Message: Thanks everyone
+------------------------------------------------------------
+[22] [Time: 10/07/2026, 16:04 to 11/07/2026, 17:41]
+    Senders: Alice, David, Eve, Ivy, Jack
+    Message: TY!
+------------------------------------------------------------
+[23] [Time: 10/07/2026, 16:11 to 11/07/2026, 18:35]
+    Senders: Alice, Bob, Charlie, David, Eve, Frank, Henry, Ivy
+    Message: Thanks!
+------------------------------------------------------------
+[24] [Time: 10/07/2026, 16:19 to 11/07/2026, 20:19]
+    Senders: Alice, Bob, Charlie, David, Eve, Grace, Henry, Ivy, Jack
+    Message: Let me review that later.
+------------------------------------------------------------
+[25] [Time: 10/07/2026, 16:35 to 11/07/2026, 17:44]
+    Senders: Charlie, David, Eve, Henry, Ivy
+    Message: Appreciate it!
+------------------------------------------------------------
+🚨 [IMPORTANT HIGHLIGHT]
+[26] [Time: 10/07/2026, 16:50]
+    Senders: Jack
+    Message: Can everyone join the urgent Zoom call right now?
+------------------------------------------------------------
+[27] [Time: 10/07/2026, 16:57 to 11/07/2026, 18:29]
+    Senders: Alice, Charlie, David, Henry, Ivy
+    Message: Thanks team
+------------------------------------------------------------
+[28] [Time: 10/07/2026, 16:59 to 11/07/2026, 17:09]
+    Senders: Alice, Bob, Charlie, Eve, Jack
+    Message: Thank you so much
+------------------------------------------------------------
+🚨 [IMPORTANT HIGHLIGHT]
+[29] [Time: 10/07/2026, 20:29]
+    Senders: Grace
+    Message: The strict deadline for the production deployment is midnight.
+------------------------------------------------------------
+[30] [Time: 10/07/2026, 21:05 to 12/07/2026, 02:24]
+    Senders: Alice, Bob, Charlie, David, Eve, Frank, Grace, Henry, Ivy, Jack
+    Message: GN all
+------------------------------------------------------------
+[31] [Time: 10/07/2026, 21:17 to 12/07/2026, 02:54]
+    Senders: Alice, Bob, Charlie, David, Frank, Grace, Henry, Ivy, Jack
+    Message: Bye guys
+------------------------------------------------------------
+[32] [Time: 10/07/2026, 22:21 to 12/07/2026, 03:06]
+    Senders: Alice, Bob, Charlie, David, Eve, Frank, Grace, Henry, Ivy, Jack
+    Message: Going offline, bye!
+------------------------------------------------------------
+🚨 [IMPORTANT HIGHLIGHT]
+[33] [Time: 11/07/2026, 00:37]
+    Senders: Grace
+    Message: Let's schedule a brief call to discuss the critical backend bug.
+------------------------------------------------------------
+[34] [Time: 11/07/2026, 02:02 to 12/07/2026, 03:14]
+    Senders: Alice, Bob, Charlie, Frank, Grace, Henry, Ivy, Jack
+    Message: See you tomorrow
+------------------------------------------------------------
+🚨 [IMPORTANT HIGHLIGHT]
+[35] [Time: 11/07/2026, 04:29]
+    Senders: Ivy
+    Message: Please drop your project status updates before the sync session.
+------------------------------------------------------------
+🚨 [IMPORTANT HIGHLIGHT]
+[36] [Time: 11/07/2026, 08:20]
+    Senders: Alice
+    Message: URGENT: The server is down, please join the emergency Teams call.
+------------------------------------------------------------
+🚨 [IMPORTANT HIGHLIGHT]
+[37] [Time: 11/07/2026, 12:33]
+    Senders: Eve
+    Message: Final code freeze deadline is tomorrow morning at 9 AM.
+------------------------------------------------------------
+🚨 [IMPORTANT HIGHLIGHT]
+[38] [Time: 11/07/2026, 16:55]
+    Senders: Bob
+    Message: Don't forget to join the client presentation meeting at 2 PM.
+------------------------------------------------------------
+🚨 [IMPORTANT HIGHLIGHT]
+[39] [Time: 11/07/2026, 21:28]
+    Senders: Charlie
+    Message: We need to schedule an architecture review session this week.
+------------------------------------------------------------
+🚨 [IMPORTANT HIGHLIGHT]
+[40] [Time: 12/07/2026, 01:35]
+    Senders: Frank
+    Message: Please review the core deployment deadline metrics posted in the main channel.
+------------------------------------------------------------
