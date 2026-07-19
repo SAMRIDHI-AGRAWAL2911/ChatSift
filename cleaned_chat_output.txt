@@ -1,0 +1,170 @@
+=== DE-CLUTTERED CHAT HISTORY REPORT ===
+Original Total Lines: 500
+Cleaned Total Core Conversations: 32
+============================================================
+
+[1] [Time: 10/07/2026, 09:04]
+    Senders: Henry, Frank, Charlie, Alice, David, Eve, Ivy, Bob, Grace, Jack
+    Priority status: 🟡 MEDIUM (Score: 3)
+    Message: Good morning!
+------------------------------------------------------------
+[2] [Time: 10/07/2026, 09:09 to 10/07/2026, 09:13]
+    Senders: Henry, Charlie, Alice, David, Ivy, Bob, Jack
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: GM guys gm
+------------------------------------------------------------
+[3] [Time: 10/07/2026, 09:26]
+    Senders: Henry, Frank, Charlie, Alice, David, Eve, Bob, Grace, Jack
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: Sounds plan.
+------------------------------------------------------------
+[4] [Time: 10/07/2026, 09:35]
+    Senders: Henry, Frank, Charlie, Alice, David, Ivy, Eve, Bob, Grace, Jack
+    Priority status: 🟡 MEDIUM (Score: 3)
+    Message: Let's catch up tomorrow.
+------------------------------------------------------------
+[5] [Time: 10/07/2026, 10:03]
+    Senders: Henry, Frank, Charlie, Alice, David, Eve, Ivy, Grace, Jack
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: Interesting point.
+------------------------------------------------------------
+[6] [Time: 10/07/2026, 10:24]
+    Senders: Henry, Frank, Charlie, Alice, David, Eve, Ivy, Bob, Grace, Jack
+    Priority status: 🟡 MEDIUM (Score: 3)
+    Message: Checking the logs now.
+------------------------------------------------------------
+[7] [Time: 10/07/2026, 10:41]
+    Senders: Henry, Frank, Charlie, Alice, Eve, Ivy, Bob, Grace, Jack
+    Priority status: 🟡 MEDIUM (Score: 3)
+    Message: The weather is nice today.
+------------------------------------------------------------
+[8] [Time: 10/07/2026, 10:58 to 10/07/2026, 11:02]
+    Senders: Henry, Frank, Charlie, Alice, David, Ivy, Eve, Bob, Grace, Jack
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: Did you check out the new update? Will update soon.
+------------------------------------------------------------
+[9] [Time: 10/07/2026, 11:07]
+    Senders: Henry, Frank, Charlie, Alice, David, Ivy, Eve, Bob, Grace, Jack
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: Almost finished with my task.
+------------------------------------------------------------
+[10] [Time: 10/07/2026, 12:05]
+    Senders: Henry, Frank, Charlie, Alice, Grace, Jack
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: Yes, I did
+------------------------------------------------------------
+[11] [Time: 10/07/2026, 12:14]
+    Senders: Henry, Alice, David, Eve, Bob, Grace, Jack
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: Me too!
+------------------------------------------------------------
+[12] [Time: 10/07/2026, 12:17]
+    Senders: David, Ivy
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: Done
+------------------------------------------------------------
+[13] [Time: 10/07/2026, 12:41]
+    Senders: Henry, Bob, Eve
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: Same here
+------------------------------------------------------------
+🚨 [IMPORTANT HIGHLIGHT]
+[14] [Time: 10/07/2026, 12:47]
+    Senders: Jack
+    Priority status: 🔴 HIGH (Score: 7)
+    Message: Reminder: We have our weekly sync meeting at 4 PM today.
+------------------------------------------------------------
+[15] [Time: 10/07/2026, 12:53]
+    Senders: Charlie, Alice, David, Eve, Ivy, Bob, Jack
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: Looks good to me
+------------------------------------------------------------
+[16] [Time: 10/07/2026, 13:04]
+    Senders: Charlie, Alice, Eve, Bob, Grace
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: Yep, all set
+------------------------------------------------------------
+[17] [Time: 10/07/2026, 13:14]
+    Senders: Charlie, David, Ivy, Eve, Bob, Grace
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: Done from my side
+------------------------------------------------------------
+[18] [Time: 10/07/2026, 14:06]
+    Senders: Henry, Frank, Charlie, David, Ivy, Eve, Bob, Grace, Jack
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: I am working on the docs.
+------------------------------------------------------------
+[19] [Time: 10/07/2026, 14:18]
+    Senders: Henry, Alice, David, Eve, Grace, Jack
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: I agree
+------------------------------------------------------------
+[20] [Time: 10/07/2026, 16:02]
+    Senders: Henry, Frank, Charlie, Alice, David, Ivy, Eve, Bob, Grace, Jack
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: Thanks everyone
+------------------------------------------------------------
+[21] [Time: 10/07/2026, 16:04]
+    Senders: Alice, David, Eve, Ivy, Bob, Jack
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: TY!
+------------------------------------------------------------
+[22] [Time: 10/07/2026, 16:11]
+    Senders: Henry, Alice, Eve, Ivy
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: Thanks!
+------------------------------------------------------------
+[23] [Time: 10/07/2026, 16:19]
+    Senders: Henry, Charlie, Alice, David, Ivy, Eve, Bob, Grace, Jack
+    Priority status: 🟡 MEDIUM (Score: 2)
+    Message: Let me review that later.
+------------------------------------------------------------
+🚨 [IMPORTANT HIGHLIGHT]
+[24] [Time: 10/07/2026, 16:50]
+    Senders: Jack
+    Priority status: 🔴 HIGH (Score: 9)
+    Message: Can everyone join the urgent Zoom call right now?
+------------------------------------------------------------
+🚨 [IMPORTANT HIGHLIGHT]
+[25] [Time: 10/07/2026, 20:29]
+    Senders: Frank, Grace
+    Priority status: 🔴 HIGH (Score: 9)
+    Message: The strict deadline for the production deployment is midnight.
+------------------------------------------------------------
+[26] [Time: 10/07/2026, 21:05]
+    Senders: Henry, Frank, Charlie, Alice, David, Eve, Ivy, Bob, Grace, Jack
+    Priority status: 🟢 NORMAL (Score: 0)
+    Message: GN all
+------------------------------------------------------------
+[27] [Time: 11/07/2026, 00:37]
+    Senders: Grace
+    Priority status: 🟡 MEDIUM (Score: 4)
+    Message: Let's schedule a brief call to discuss the critical backend bug.
+------------------------------------------------------------
+[28] [Time: 11/07/2026, 04:29]
+    Senders: Ivy
+    Priority status: 🟡 MEDIUM (Score: 2)
+    Message: Please drop your project status updates before the sync session.
+------------------------------------------------------------
+🚨 [IMPORTANT HIGHLIGHT]
+[29] [Time: 11/07/2026, 08:20]
+    Senders: Alice
+    Priority status: 🔴 HIGH (Score: 6)
+    Message: URGENT: The server is down, please join the emergency Teams call.
+------------------------------------------------------------
+🚨 [IMPORTANT HIGHLIGHT]
+[30] [Time: 11/07/2026, 12:33]
+    Senders: Eve
+    Priority status: 🔴 HIGH (Score: 7)
+    Message: Final code freeze deadline is tomorrow morning at 9 AM.
+------------------------------------------------------------
+[31] [Time: 11/07/2026, 16:55]
+    Senders: Bob
+    Priority status: 🟡 MEDIUM (Score: 2)
+    Message: Don't forget to join the client presentation meeting at 2 PM.
+------------------------------------------------------------
+[32] [Time: 11/07/2026, 21:28]
+    Senders: Charlie
+    Priority status: 🟡 MEDIUM (Score: 2)
+    Message: We need to schedule an architecture review session this week.
+------------------------------------------------------------
